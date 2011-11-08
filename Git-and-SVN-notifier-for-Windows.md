@@ -1,6 +1,6 @@
 SCM Notifier is a tool to monitor Git and SVN repositories.
 
-SCM Notifier is forked from SVN Notifier (http://svnnotifier.tigris.org/).
+This program is forked from SVN Notifier (http://svnnotifier.tigris.org/).
 
 This is alpha stage. Currently, git pull(equivalent to update on Svn) is not supported for now.
 
