@@ -16,9 +16,8 @@ Microsoft .NET Framework 4.0
 Microsoft Visual Studio 2010, C#
 
 
+## I NEED YOUR HELP!
 This is alpha stage. Currently, git pull(equivalent to update on Svn) is not supported for now.
-
-I NEED YOUR HELP!
 
 Actually, I don't know how to check programatically whether local repository is up-to-date compared to remote server, especially in Windows environment. Feedbacks are welcome if you have any ideas on this issue or other suggestions.
 
