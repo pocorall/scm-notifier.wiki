@@ -1,10 +1,3 @@
-
-![](http://1click.lv/GitHub/ScmNotifier/s1.png)
-
-![](http://1click.lv/GitHub/ScmNotifier/s2.png)
-
-
-
 SCM Notifier is a tool to monitor Git and SVN repositories.
 
 This program is forked from SVN Notifier (http://svnnotifier.tigris.org/).
